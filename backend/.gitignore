@@ -1,0 +1,10 @@
+node_modules/
+.env
+.vscode/
+backend/node_modules/
+DynamicFormApp/node_modules/
+android/build/
+ios/build/
+.gradle/
+.idea/
+*.log
